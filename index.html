@@ -120,7 +120,7 @@
     <section id="projects" aria-labelledby="projects-heading">
       <div class="column">
         <h2 id="projects-heading" tabindex="-1">Selected Projects</h2>
-        <p>Two products I took from problem definition to live deployment. I defined the scope, designed the user flows and made the product decisions, using AI-assisted development to build and iterate.</p>
+        <p>Three products I took from problem definition to a working build. I defined the scope, designed the user flows and made the product decisions, using AI-assisted development to build and iterate.</p>
         <article class="project">
           <h3>DataPlug</h3>
           <p class="tagline">API monitoring that checks the response, not just the status code.</p>
@@ -238,6 +238,65 @@
               <p>The pain was weaker than I assumed. Many field BD people capture informally: the strongest make mental notes or write things up in a notebook or back at the hotel, and some already use dedicated capture devices that sync to their CRM. A new capture habit inside Telegram wasn't a strong enough pull, which points to an ICP or pain-intensity mismatch. Next time I'd test how often and how badly the problem hurts before building the full loop.</p>
               <h4>Status.</h4>
               <p>The bot and site are live in private beta. Development is paused.</p>
+            </div>
+          </details>
+        </article>
+        <article class="project">
+          <h3>Paws for Pledges HK</h3>
+          <p class="tagline">A concept prototype for funding urgent vet bills at Hong Kong animal shelters, built with AI and deliberately shelved.</p>
+          <p class="pill">Concept prototype</p>
+          <figure class="project-shot project-shot-portrait">
+            <a class="shot-open" href="/assets/img/projects/pawsforpledges-1.jpg" data-shot-open="pawsforpledges-shot">
+              <img src="/assets/img/projects/pawsforpledges-1.jpg" alt="Paws for Pledges HK patient directory with three rescue animals, itemized vet costs in HKD, and funding progress. Select to view the full screenshot." width="1024" height="661" loading="lazy">
+            </a>
+          </figure>
+          <dialog class="shot-dialog shot-dialog-wide" id="pawsforpledges-shot" aria-label="Paws for Pledges HK screenshot">
+            <form method="dialog">
+              <button type="submit" class="button">Close</button>
+            </form>
+            <img src="/assets/img/projects/pawsforpledges-1.jpg" alt="" width="1024" height="661">
+          </dialog>
+          <p>A volunteer picks one rescue animal and runs a challenge. Donors see the itemized vet costs and how far the funding has got. It is a working demo, not a live fundraising service.</p>
+          <ul class="tags">
+            <li>TanStack Start</li>
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Tailwind</li>
+            <li>Supabase</li>
+            <li>Stripe Checkout</li>
+            <li>Vercel</li>
+          </ul>
+          <div class="actions">
+            <a class="button" href="https://pawsforpledges.vercel.app" target="_blank" rel="noopener noreferrer">Live demo, not a live service</a>
+          </div>
+          <details>
+            <summary>Read the case study</summary>
+            <div class="case-body">
+              <h4>The problem.</h4>
+              <p>Hong Kong animal shelters face vet bills of roughly HK$5,000–30,000+ per animal. A volunteer can raise money through their own network, but a donor often cannot see which treatment the money pays for.</p>
+              <h4>Who it's for.</h4>
+              <p>Shelters with those bills, volunteers who want to fundraise with a specific challenge, and donors who want the cost itemized.</p>
+              <h4>What it does.</h4>
+              <ul>
+                <li>Show a catalogue of animals with itemized treatments in HKD.</li>
+                <li>Let a volunteer create a challenge for one animal, such as a hike.</li>
+                <li>Take donations through Stripe Checkout in test mode.</li>
+                <li>Track funding progress in a ledger.</li>
+                <li>Give milestone badges that are not ranked against other volunteers.</li>
+                <li>Show a gallery of recovery stories.</li>
+                <li>Route a Section 88 receipt to the charity. The prototype issues no receipts.</li>
+              </ul>
+              <h4>Key product decisions.</h4>
+              <ol>
+                <li>Stop at a demo. Hong Kong fundraising permits sit with registered charities, and a receipt has to come from the Section 88 charity.</li>
+                <li>Pooled money would need to go to the charity or the treating clinic, not sit on the platform.</li>
+                <li>Each shelter would have to agree to take part. Demand from shelters and volunteers is unproven.</li>
+                <li>A real launch would need Stripe Connect, charity agreements, a shelter portal, and local payment rails (FPS, PayMe). Those were out of scope.</li>
+              </ol>
+              <h4>How it's built.</h4>
+              <p>TanStack Start, React, TypeScript and Tailwind, with Supabase (Postgres and row-level security) and Stripe Checkout using a signed webhook. Deployed on Vercel. I generated and iterated the prototype with Lovable, over a weekend, after a community event in Hong Kong on AI for social impact.</p>
+              <h4>Status.</h4>
+              <p>Concept demo only. The shelters are fictional, the photos are stock, and it takes no real payments. I stopped on purpose: the prototype was quick to build, but the permits, the charity operations, and the unproven demand made it the wrong project to continue now. I would revisit it if time and resources allow.</p>
             </div>
           </details>
         </article>
